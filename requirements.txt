@@ -2,3 +2,7 @@
 langcodes==3.3.0
 language-data==1.1
 numpy==1.26.4
+
+# CrewAI Integration Dependencies
+crewai>=0.86.0
+langchain-openai>=0.3.0
